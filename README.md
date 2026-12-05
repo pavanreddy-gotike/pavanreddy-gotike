@@ -76,15 +76,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=pavanreddy-gotike&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavanreddy-gotike&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="40%"/>
-</p>
-
----
-
 <p align="center">
 <i>💼 Open to Senior Full Stack / Java Backend Engineer opportunities — let's connect!</i>
 </p>
